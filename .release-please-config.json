@@ -1,6 +1,7 @@
 {
   "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
   "release-type": "simple",
+  "last-release-sha": "646604f326a2228ec83ef5d99586faa2bf6b40fe",
   "packages": {
     ".": {
       "changelog-path": "CHANGELOG.md",
